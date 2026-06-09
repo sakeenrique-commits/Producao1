@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Dashboard Ferrosider",
+  "description": "Painel de controle BI de produtividade vs perdas da Ferrosider, com detalhamento de indicadores, departamentos, máquinas e ordens de produção.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
